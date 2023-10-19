@@ -1,4 +1,4 @@
-# [Bank App (Real Name TBD)](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#bank-app)
+# [CJJ](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#bank-app)
 
 Use the following wiki as a template for your own wiki -- note: you will need to replace all the information here with your own. Your presentation can share the same content as this wiki for the Oct 20th deadline.
 
