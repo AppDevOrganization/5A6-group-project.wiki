@@ -9,10 +9,9 @@ Determine and document the requirements for the business logic of your web appli
 ### [Introduction and Motivation](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#introduction-and-motivation)
 
 Give the motivations for your project — what inspired it and what you hope to achieve. This should be in-line with the README you created in the previous part of the milestone.
-* what kind of problem are you trying to solve
-* what kind of capability to you want to provide the user
-* what kind of experience do you want to give the user.
-
+* This application helps customers keep track of their bank information. With this app, they can easily check the state of their finances on their phone.
+* Users will be able to check their Chequing and Savings account information, including balances and transactions, and will have the ability to transer funds between different types of accounts. They will also be able to view their credit card history, and can pay their credit card statement with funds from either the Chequing or Savings accounts.
+* Users should be able to easily navigate between different parts of the app.
 ### [Business Logic Requirements](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#business-logic-requirements)
 
 Identify your data needs, user interface requirements, key required operations and any data dependencies. Highlight any validity constraints on data, user interface, and operations. Describe any “rules” that will apply. For example:
