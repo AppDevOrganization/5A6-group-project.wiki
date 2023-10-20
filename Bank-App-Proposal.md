@@ -76,33 +76,109 @@ Users should be able to update their profile details, including contact informat
 
 ## [Part B: Interface Requirements](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#part-b-interface-requirements)
 
-Design and document a proposal for a coherent, consistent application that will meet the business logic requirements defined in Part A, as well as the technical, functional and soft requirements of the project
-
 ### [Interface Design](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#interface-design)
 
-Describe the inspiration for your interface design. Provide detailed mock-ups of the interface, sufficient to identify the aesthetics and key functionality. This section should clearly inform front-end development.
-* A mock-up should be given for each key feature.
-* Mockups may be created with computer software or hand-drawn.
-### Overview
+#### Overview
+
+The way customers will get a brief summary of their finances.
+
 ![Image](https://i.ibb.co/hKfXWFw/overview.png)
-### Chequing Account
+
+#### Chequing Account
+
+The main way for customers to control their Chequing accounts.
+
 ![Image](https://i.ibb.co/m9GssyC/chequing.png)
-### Savings Account
+
+#### Savings Account
+
+Provides a screen for customers to manage their Savings accounts.
+
 ![Image](https://i.ibb.co/QXgdzkh/savings.png)
-### Credit Payment
+
+#### Credit Cards
+
+An overview of the customer's Credit Card information.
+
 ![Image](https://i.ibb.co/9vxM39M/credit.png)
-### Payment Transfer
+
+#### Payment Transfer
+
+The main way to transfer funds between the Chequing, Savings, and Credit Card accounts.
+
 ![Image](https://i.ibb.co/ZXQR633/transfer.png)
 
 ### [Application Features](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#application-features)
 
 Describe the features of the application. A feature should be discussed in terms of the UI elements, user actions, the back-end functionality and the requirement(s) it is in service of. A feature should be indicated as a “Must-Have” or as a “Nice-to-Have”.
 
+#### Summaries (Must-Have)
+
+* The customer must have a way of obtaining their information in a quick and brief manner.
+* An overview screen will be created for displaying the totals for each account type.
+* The totals must be displayed in a way that makes it clear which accounts it is used to summarize.
+* A Card featuring large Text elements for the totals and account types will display it in organized fashion.
+* The summary information must be continually updated upon any changes to the data.
+
+#### Tab Navigation (Must-Have)
+
+* The customer must have a way of easily switching between the different account types.
+* A navigation bar at the top featuring tabs for the individual accounts will be displayed.
+* Will require the use of a Scaffold for displaying the tab items at the top of the app.
+* The back-end functionality of this feature will require the use of the Compose Navigation dependency and the property set-up of controllers, hosts, maps, and routes.
+
+#### Transfers (Must-Have)
+
+* The customer must have a way to transfer funds between the Chequing, Savings, and Credit Card accounts.
+* An individual screen for transfers will be created. It will show two drop-down menus to select which accounts to facilitate an exchange between.
+* A TextField will be displayed for retrieving user input over how much the customer wants to transfer
+* A 'Transfer' button will, on sufficient funds, activate the exchange.
+* Back-end error validation to ensure that there are sufficient funds, so the customer does not overdraw from their accounts.
+* On errors, a message must be displayed to indicate what went wrong.
+
+#### Credit Card Payments (Must-Have)
+
+* The customer must have a way of paying off their monthly credit card statements.
+* A list of expenses that were made during a specific statement period will be displayed.
+* Each individual expense will be listed by using Jetpack Compose's Lazy Column and Lazy Item elements.
+* The information for the expenses, including dates, totals, and descriptions will be detailed.
+* A 'Pay' button is featured for navigating to the payment transfer screen, allowing them to pay off their balance with funds from either the Chequing or Savings accounts.
+
+#### Switch to Dark Mode (Nice-to-Have)
+
+* Some way of allowing the customer to switch between light and dark modes on the app.
+* A button can be displayed on the screen that allows them to toggle between 'Off' and 'On'.
+* After a toggle event occurs, enable the settings on the back-end to make the boolean for a specific mode set to true.
+
 ### [Coding Techniques/technologies](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#coding-techniquestechnologies)
 
-The core coding techniques and technologies that will be used should be documented. Document these even if they are largely in line with what we have done in class (i.e., state explicitly that you are using the Jetpack Compose framework). If you are planning to use methods not covered in class, document them in sufficient detail to inform development. Take a look at the [sample compose apps](https://github.com/android/compose-samples/tree/main) we saw in Milestone 1 for inspiration.
+#### State
 
-The goal of this design section is to be as comprehensive as possible in specifying what you will implement and how. But, you are allowed to adapt things as appropriate as development proceeds. E.g., a technique turns out to be too hard, a 3rd party tool doesn’t meet the need the way you thought it would, you identify a new technique that could add some interesting functionality, etc.
+* The technique for remembering and changing the state of data.
+* Information for the different accounts will be constantly updated, therefore it's necessary to keep track of any changes.
+* Will require the use of the _'remember'_ function on a Mutable piece of data, such as an account total.
+
+#### Navigation
+
+* The technology for switching between different screens in the application.
+* Will require the use of the Compose Navigation dependency.
+* A NavController will be set up to facilitate the transfer between routes.
+* Adding a NavHost and creating a navigation graph for the different endpoints of the application.
+
+#### Material Theming
+
+* The technology for handling the aesthetics of the application.
+* Indicating the theme we wish to use via the Theme.kt file.
+* Creating our own custom colors for the app and detailing them in the Color.kt file.
+* Creating our own custom typography to write information through the Typography.kt file.
+* Creating our own custom shapes to display the information via the Shape.kt file.
+* Indicating the theme we wish to use via the Theme.kt file, allowing us to switch between different aesthetic types.
+
+#### Re-Use of Composables
+
+* A technique of displaying unique information through a set of common Composable elements.
+* The more efficient way of creating screens for the application which have similar purposes.
+* The Chequing and Savings accounts will be quite similar, and the re-use of their Composable screens will deter pointless code from clogging up memory and make the app faster to run.
 
 ## [Part C: Project Planning](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#part-c-project-planning)
 
