@@ -45,19 +45,14 @@ An interface for setting up and managing bill payments, with validation for paye
 Users should be able to update their profile details, including contact information, password, and security settings.
 
 
-Key Required Operations:
+### Key Required Operations ###
 
-User Authentication: Users should be able to securely log in to their accounts with valid credentials.
-
-View Account Balances: Users must be able to check their account balances.
-
-Transaction Execution: The app should enable users to make various transactions, such as fund transfers, bill payments, and deposits.
-
-Data Encryption: All sensitive data, including login credentials and transaction details, should be encrypted to ensure security.
-
-Notification Handling: The app should provide options for users to enable or disable notifications for account activity and important alerts.
-
-Error Handling: Proper handling of errors, like failed transactions, is essential, with clear error messages and recovery options.
+- Users should be able to securely log in to their accounts with valid credentials.
+- Users must be able to check their account balances.
+- The app should enable users to make various transactions, such as fund transfers, bill payments, and deposits.
+- All sensitive data, including login credentials and transaction details, should be encrypted to ensure security.
+- Error Handling: Proper handling of errors, like failed transactions, is essential, with clear error messages and recovery options.
+- The app should provide options for users to enable or disable notifications for account activity and important alerts. (optional)
 
 Data Dependencies:
 
