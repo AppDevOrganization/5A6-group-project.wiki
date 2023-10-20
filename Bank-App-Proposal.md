@@ -10,7 +10,7 @@ The motivation for our bank mobile application is to make banking more convenien
 
 ## [Business Logic Requirements](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#business-logic-requirements)
 
-Data Needs
+### Data Needs ###
 
 #### User Data ####
 The application needs user data, including names, contact information, and account details (e.g., account numbers, balances, transaction history).
