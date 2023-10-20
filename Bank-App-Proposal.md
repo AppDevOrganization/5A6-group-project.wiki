@@ -20,7 +20,7 @@ It should store details of financial transactions, including transaction type, d
 To ensure user authentication and security, the app should store user login credentials (encrypted) and session information.
 
 #### Bill Payment Data ####
-If the app supports bill payments, it should have a database of payee information, bill details, and payment history.
+It should have a database of payee information, bill details, and payment history.
 
 ### User Interface Requirements ###
 
