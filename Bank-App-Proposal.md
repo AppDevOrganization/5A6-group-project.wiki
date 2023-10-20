@@ -54,9 +54,9 @@ Error Handling: Proper handling of errors, like failed transactions, is essentia
 
 Data Dependencies:
 
-User Profile and Transactions: Transaction data is dependent on user profiles and must be linked to the corresponding user accounts.
+- Transaction data is dependent on user profiles and must be linked to the corresponding user accounts.
 
-Bill Payment Data: Bill payment services depend on stored payee data, including payee names and account numbers.
+- Bill payment services depend on stored payee data, including payee names and account numbers.
 
 Validity Constraints:
 
