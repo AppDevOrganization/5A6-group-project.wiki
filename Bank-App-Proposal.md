@@ -24,21 +24,26 @@ To ensure user authentication and security, the app should store user login cred
 #### Bill Payment Data ####
 If the app supports bill payments, it should have a database of payee information, bill details, and payment history.
 
-User Interface Requirements:
+### User Interface Requirements ###
 
-User Registration and Login: The app must have user-friendly registration and login screens with data validation for email addresses, passwords, and account numbers.
+#### User Registration and Login ####
+The app must have user-friendly registration and login screens with data validation for email addresses, passwords, and account numbers.
 
-Dashboard: A well-organized dashboard displaying account balances, recent transactions, and personalized financial insights.
+#### Dashboard ####
+A well-organized dashboard displaying account balances, recent transactions, and personalized financial insights.
 
-Transaction History: Users should be able to view and search their transaction history, with options for filtering by date, type, and amount.
+#### Transaction History ####
+ Users should be able to view and search their transaction history, with options for filtering by date, type, and amount.
 
-Fund Transfer: A feature for transferring funds between accounts, requiring entry of recipient account details and transfer amounts.
+#### Fund Transfer ####
+ A feature for transferring funds between accounts, requiring entry of recipient account details and transfer amounts.
 
-Bill Payment: An interface for setting up and managing bill payments, with validation for payee information.
+#### Bill Payment ####
+An interface for setting up and managing bill payments, with validation for payee information.
 
-Profile Management: Users should be able to update their profile details, including contact information, password, and security settings.
+#### Profile Management ####
+Users should be able to update their profile details, including contact information, password, and security settings.
 
-Customer Support: An easy way to contact customer support, which may involve submitting queries and attaching documents.
 
 Key Required Operations:
 
