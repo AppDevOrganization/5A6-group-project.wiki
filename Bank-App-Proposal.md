@@ -10,14 +10,16 @@ The motivation for our bank mobile application is to make banking more convenien
 
 ### [Business Logic Requirements](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#business-logic-requirements)
 
-Data Needs:
+Data Needs
 
 #### User Data ####
 The application needs user data, including names, contact information, and account details (e.g., account numbers, balances, transaction history).
 
-Transaction Data: It should store details of financial transactions, including transaction type, date, amount, and recipient/payer information.
+### Transaction Data ###
+It should store details of financial transactions, including transaction type, date, amount, and recipient/payer information.
 
-Security Data: To ensure user authentication and security, the app should store user login credentials (encrypted) and session information.
+### Security Data ###
+To ensure user authentication and security, the app should store user login credentials (encrypted) and session information.
 
 Location Data: If location-based services are offered (e.g., finding nearby ATMs or branches), the app may require access to the user's location data.
 
