@@ -69,7 +69,7 @@ Users should be able to update their profile details, including contact informat
 
 - User accounts must have unique email addresses or account numbers.
 - Transactions should not cause negative account balances. Sufficient funds must be available before a transaction is approved.
-- Frequency: For recurring bill payments, there must be a rule for how frequently the payments are made (e.g., monthly, quarterly).
+- For recurring bill payments, there must be a rule for how frequently the payments are made (e.g., monthly, quarterly). (optional)
 - Implement a rule for session timeout to ensure security if users are inactive for a specified period. (optional)
 
 ## [Part B: Interface Requirements](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#part-b-interface-requirements)
