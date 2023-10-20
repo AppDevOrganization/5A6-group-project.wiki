@@ -1,7 +1,7 @@
 # [CJJ](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#bank-app)
+![Image](https://i.ibb.co/1dSdQjn/cjj.jpg)
 
 ## [Part A: Project Requirements](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#part-a-project-requirements)
-![Image](https://i.ibb.co/1dSdQjn/cjj.jpg)
 ### [Introduction and Motivation](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#introduction-and-motivation)
 
 The motivation for our bank mobile application is to make banking more convenient, efficient, and secure for users while also providing a platform for banks to innovate and better serve their customers. The ultimate goal is to enhance the overall banking experience and address the evolving needs and expectations of today's new generation. It provides access to account information, transactions, and various financial services 24/7, making banking more accessible and flexible for users.
