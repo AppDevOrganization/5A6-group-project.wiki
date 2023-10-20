@@ -168,7 +168,6 @@ The main way to transfer funds between the Chequing, Savings, and Credit Card ac
 * Creating our own custom colors for the app and detailing them in the Color.kt file.
 * Creating our own custom typography to write information through the Typography.kt file.
 * Creating our own custom shapes to display the information via the Shape.kt file.
-* Indicating the theme we wish to use via the Theme.kt file, allowing us to switch between different aesthetic types.
 
 #### Re-Use of Composables
 
