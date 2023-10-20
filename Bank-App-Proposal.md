@@ -177,8 +177,6 @@ The main way to transfer funds between the Chequing, Savings, and Credit Card ac
 
 ## [Part C: Project Planning](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#part-c-project-planning)
 
-Create a development plan for successfully completing the project. The plan must include a timeline, a tasking plan and a coordination plan
-
 ### [Timeline](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#timeline)
 
 Indicate the key milestones of the project. You will find the [course calendar](https://michaelhaaf.github.io/5A6-F23/about/calendar) and particularly the [Project Overview](https://michaelhaaf.github.io/5A6-F23/project/01-outline/) useful. Some key milestones to include in your timeline are:
