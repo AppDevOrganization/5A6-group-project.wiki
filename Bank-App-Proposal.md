@@ -179,13 +179,19 @@ The main way to transfer funds between the Chequing, Savings, and Credit Card ac
 
 ### [Timeline](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#timeline)
 
-Indicate the key milestones of the project. You will find the [course calendar](https://michaelhaaf.github.io/5A6-F23/about/calendar) and particularly the [Project Overview](https://michaelhaaf.github.io/5A6-F23/project/01-outline/) useful. Some key milestones to include in your timeline are:
-* Milestone 3a: Nov 3
-* Milestone 3b: Nov 17
-* Milestone 4a: Dec 1
-* Milestone 4b: Dec 7
+**Milestones:**
+- [UI Implementation](https://github.com/AppDevOrganization/5A6-group-project/milestone/3) => November 3rd
+- [Backend Implementation](https://github.com/AppDevOrganization/5A6-group-project/milestone/2) => November 17th
+(Subject to change)
 
-Take into account Assignment deadlines from the calendar as well. Note: assignments 2-4 are designed to be complementary with project work — you will be honing skills that you can re-use/adapt for your project naturally throughout the semester. Most classes in late October and throughout November will be available for lab time, as we will have covered most course concepts. Take into account the [Academic Calendar](https://johnabbott.qc.ca/wp-content/uploads/2023/05/DAY_Academic-Calendar_2023-2024_Final_March_2023.pdf) in your planning.
+**General Tasks:**
+- Chequing Screen
+- Savings Screen
+- Credit Screen
+- Overview Screen
+- Sign up
+- Log in
+- Money transfer
 
 ### [Coordination plan](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#coordination-plan)
 
