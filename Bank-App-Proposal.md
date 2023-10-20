@@ -12,7 +12,8 @@ The motivation for our bank mobile application is to make banking more convenien
 
 Data Needs:
 
-User Data: The application needs user data, including names, contact information, and account details (e.g., account numbers, balances, transaction history).
+# User Data # 
+The application needs user data, including names, contact information, and account details (e.g., account numbers, balances, transaction history).
 
 Transaction Data: It should store details of financial transactions, including transaction type, date, amount, and recipient/payer information.
 
