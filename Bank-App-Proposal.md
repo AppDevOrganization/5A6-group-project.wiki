@@ -189,14 +189,6 @@ Indicate the key milestones of the project. You will find the [course calendar](
 
 Take into account Assignment deadlines from the calendar as well. Note: assignments 2-4 are designed to be complementary with project work — you will be honing skills that you can re-use/adapt for your project naturally throughout the semester. Most classes in late October and throughout November will be available for lab time, as we will have covered most course concepts. Take into account the [Academic Calendar](https://johnabbott.qc.ca/wp-content/uploads/2023/05/DAY_Academic-Calendar_2023-2024_Final_March_2023.pdf) in your planning.
 
-### [Tasking plan](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#tasking-plan)
-
-Indicate, as much as possible, all the tasks involved in the project and who those tasks are assigned to. You should break tasks up into subtasks as appropriate. For each task, create an issue on your GitHub Project that corresponds to that task. Each issue should be detailed with a short prose description at least one sentence long. As much as possible, indicate any dependencies between tasks.
-
-Ideally, this section of your proposal can link to a set of issues you have created on GitHub.
-
-All tasks should be assigned their own anticipated deadline. This is not a hard deadline, but should reflect dependencies and should guide your team’s priorities. For instance, “nice-to-Haves” should generally not be given priority over “must-haves”.
-
 ### [Coordination plan](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#coordination-plan)
 
 Our team will mostly work on this project asynchronously, but we will discuss the changes we make before and after committing them. For our method of communication, we will be using Discord (text messaging and voice chat). A lot of the work we do will be done during the weekdays, while also dedicating some time on the weekends to work on the project. We will take advantage of class time to work on tasks and issues for the current milestone.
