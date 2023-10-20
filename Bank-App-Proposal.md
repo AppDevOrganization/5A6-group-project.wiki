@@ -195,4 +195,4 @@ The main way to transfer funds between the Chequing, Savings, and Credit Card ac
 
 ### [Coordination plan](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#coordination-plan)
 
-Our team will mostly work on this project asynchronously, but we will discuss the changes we make before and after committing them. For our method of communication, we will be using Discord (text messaging and voice chat). A lot of the work we do will be done during the weekdays, while also dedicating some time on the weekends to work on the project. We will take advantage of class time to work on tasks and issues for the current milestone.
+Our team will mostly work on this project asynchronously, but we will discuss the changes we make before and after committing them. For our method of communication, we will be using Discord. A lot of the work we do will be done during the weekdays, while also dedicating some time on the weekends to work on the project. We will take advantage of class time to work on tasks and issues for the current milestone.
