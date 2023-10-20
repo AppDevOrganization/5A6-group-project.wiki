@@ -15,15 +15,14 @@ Data Needs
 #### User Data ####
 The application needs user data, including names, contact information, and account details (e.g., account numbers, balances, transaction history).
 
-### Transaction Data ###
+#### Transaction Data ####
 It should store details of financial transactions, including transaction type, date, amount, and recipient/payer information.
 
-### Security Data ###
+#### Security Data ####
 To ensure user authentication and security, the app should store user login credentials (encrypted) and session information.
 
-Location Data: If location-based services are offered (e.g., finding nearby ATMs or branches), the app may require access to the user's location data.
-
-Bill Payment Data: If the app supports bill payments, it should have a database of payee information, bill details, and payment history.
+#### Bill Payment Data ####
+If the app supports bill payments, it should have a database of payee information, bill details, and payment history.
 
 User Interface Requirements:
 
