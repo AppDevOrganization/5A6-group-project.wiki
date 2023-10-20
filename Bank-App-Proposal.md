@@ -60,13 +60,10 @@ Bill Payment Data: Bill payment services depend on stored payee data, including 
 
 Validity Constraints:
 
-User Authentication: All user accounts must have a valid email address and password.
-
-Transaction Validation: All financial transactions must include mandatory fields like recipient information and transaction amount.
-
-Bill Payment Validation: Bill payment entries must include complete and accurate payee information.
-
-Data Security: All user data, including login credentials, must be securely encrypted to protect against data breaches.
+- All user accounts must have a valid email address and password.
+- All financial transactions must include mandatory fields like recipient information and transaction amount.
+- Bill payment entries must include complete and accurate payee information.
+- All user data, including login credentials, must be securely encrypted to protect against data breaches.
 
 Rules:
 
