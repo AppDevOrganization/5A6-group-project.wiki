@@ -10,11 +10,73 @@ The motivation for our bank mobile application is to make banking more convenien
 
 ### [Business Logic Requirements](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#business-logic-requirements)
 
-Identify your data needs, user interface requirements, key required operations and any data dependencies. Highlight any validity constraints on data, user interface, and operations. Describe any “rules” that will apply. For example:
-* all entries must have a name and title, but optionally an image
-* all users must have a profile indicating their name, age and seating preference
-* all spells must have a type, title and area of effect, but may belong to multiple schools
-* all artist names must be unique; no two items may be placed in the same location
+Data Needs:
+
+User Data: The application needs user data, including names, contact information, and account details (e.g., account numbers, balances, transaction history).
+
+Transaction Data: It should store details of financial transactions, including transaction type, date, amount, and recipient/payer information.
+
+Security Data: To ensure user authentication and security, the app should store user login credentials (encrypted) and session information.
+
+Location Data: If location-based services are offered (e.g., finding nearby ATMs or branches), the app may require access to the user's location data.
+
+Bill Payment Data: If the app supports bill payments, it should have a database of payee information, bill details, and payment history.
+
+User Interface Requirements:
+
+User Registration and Login: The app must have user-friendly registration and login screens with data validation for email addresses, passwords, and account numbers.
+
+Dashboard: A well-organized dashboard displaying account balances, recent transactions, and personalized financial insights.
+
+Transaction History: Users should be able to view and search their transaction history, with options for filtering by date, type, and amount.
+
+Fund Transfer: A feature for transferring funds between accounts, requiring entry of recipient account details and transfer amounts.
+
+Bill Payment: An interface for setting up and managing bill payments, with validation for payee information.
+
+Profile Management: Users should be able to update their profile details, including contact information, password, and security settings.
+
+Customer Support: An easy way to contact customer support, which may involve submitting queries and attaching documents.
+
+Key Required Operations:
+
+User Authentication: Users should be able to securely log in to their accounts with valid credentials.
+
+View Account Balances: Users must be able to check their account balances.
+
+Transaction Execution: The app should enable users to make various transactions, such as fund transfers, bill payments, and deposits.
+
+Data Encryption: All sensitive data, including login credentials and transaction details, should be encrypted to ensure security.
+
+Notification Handling: The app should provide options for users to enable or disable notifications for account activity and important alerts.
+
+Error Handling: Proper handling of errors, like failed transactions, is essential, with clear error messages and recovery options.
+
+Data Dependencies:
+
+User Profile and Transactions: Transaction data is dependent on user profiles and must be linked to the corresponding user accounts.
+
+Bill Payment Data: Bill payment services depend on stored payee data, including payee names and account numbers.
+
+Validity Constraints:
+
+User Authentication: All user accounts must have a valid email address and password.
+
+Transaction Validation: All financial transactions must include mandatory fields like recipient information and transaction amount.
+
+Bill Payment Validation: Bill payment entries must include complete and accurate payee information.
+
+Data Security: All user data, including login credentials, must be securely encrypted to protect against data breaches.
+
+Rules:
+
+Unique User Identification: User accounts must have unique email addresses or account numbers.
+
+Transaction Consistency: Transactions should not cause negative account balances. Sufficient funds must be available before a transaction is approved.
+
+Billing Frequency: For recurring bill payments, there must be a rule for how frequently the payments are made (e.g., monthly, quarterly).
+
+Session Timeout: Implement a rule for session timeout to ensure security if users are inactive for a specified period.
 
 Note: This is not a set of “features”. This is a description of your acceptance critera, that is, what your application needs to be able to do in order to be considered a success.
 
