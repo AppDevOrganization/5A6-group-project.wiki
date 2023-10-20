@@ -37,7 +37,7 @@ A well-organized dashboard displaying account balances, recent transactions, and
  A feature for transferring funds between accounts, requiring entry of recipient account details and transfer amounts.
 
 #### Bill Payment ####
-An interface for setting up and managing bill payments, with validation for payee information.
+An interface for setting up and managing bill payments, with validation for payee information. (optional)
 
 #### Profile Management ####
 Users should be able to update their profile details, including contact information, password, and security settings.
@@ -62,7 +62,7 @@ Users should be able to update their profile details, including contact informat
 
 - All user accounts must have a valid email address and password.
 - All financial transactions must include mandatory fields like recipient information and transaction amount.
-- Bill payment entries must include complete and accurate payee information.
+- Bill payment entries must include complete and accurate payee information. (optional)
 - All user data, including login credentials, must be securely encrypted to protect against data breaches.
 
 ### Rules ###
