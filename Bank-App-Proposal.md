@@ -78,8 +78,6 @@ Billing Frequency: For recurring bill payments, there must be a rule for how fre
 
 Session Timeout: Implement a rule for session timeout to ensure security if users are inactive for a specified period.
 
-Note: This is not a set of “features”. This is a description of your acceptance critera, that is, what your application needs to be able to do in order to be considered a success.
-
 ## [Part B: Interface Requirements](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#part-b-interface-requirements)
 
 Design and document a proposal for a coherent, consistent application that will meet the business logic requirements defined in Part A, as well as the technical, functional and soft requirements of the project
