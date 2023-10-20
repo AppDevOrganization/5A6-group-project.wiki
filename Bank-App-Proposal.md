@@ -182,6 +182,7 @@ The main way to transfer funds between the Chequing, Savings, and Credit Card ac
 **Milestones:**
 - [UI Implementation](https://github.com/AppDevOrganization/5A6-group-project/milestone/3) => November 3rd
 - [Backend Implementation](https://github.com/AppDevOrganization/5A6-group-project/milestone/2) => November 17th
+
 (Subject to change)
 
 **General Tasks:**
