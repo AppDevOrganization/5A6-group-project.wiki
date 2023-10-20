@@ -70,13 +70,13 @@ Data Security: All user data, including login credentials, must be securely encr
 
 Rules:
 
-Unique User Identification: User accounts must have unique email addresses or account numbers.
+- User accounts must have unique email addresses or account numbers.
 
-Transaction Consistency: Transactions should not cause negative account balances. Sufficient funds must be available before a transaction is approved.
+- Transactions should not cause negative account balances. Sufficient funds must be available before a transaction is approved.
 
-Billing Frequency: For recurring bill payments, there must be a rule for how frequently the payments are made (e.g., monthly, quarterly).
+- Frequency: For recurring bill payments, there must be a rule for how frequently the payments are made (e.g., monthly, quarterly).
 
-Session Timeout: Implement a rule for session timeout to ensure security if users are inactive for a specified period.
+- Implement a rule for session timeout to ensure security if users are inactive for a specified period. (optional)
 
 ## [Part B: Interface Requirements](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#part-b-interface-requirements)
 
