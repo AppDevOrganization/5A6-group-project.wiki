@@ -1,7 +1,7 @@
 # [CJJ](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#bank-app)
 
 ## [Part A: Project Requirements](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#part-a-project-requirements)
-![Image](https://i.ibb.co/1dSdQjn/cjj.jpg =250x250)
+![Image](https://i.ibb.co/1dSdQjn/cjj.jpg | width=100)
 ### [Introduction and Motivation](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#introduction-and-motivation)
 
 The motivation for our bank mobile application is to make banking more convenient, efficient, and secure for users while also providing a platform for banks to innovate and better serve their customers. The ultimate goal is to enhance the overall banking experience and address the evolving needs and expectations of today's new generation. It provides access to account information, transactions, and various financial services 24/7, making banking more accessible and flexible for users.
@@ -107,8 +107,6 @@ The main way to transfer funds between the Chequing, Savings, and Credit Card ac
 ![Image](https://i.ibb.co/ZXQR633/transfer.png)
 
 ### [Application Features](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#application-features)
-
-Describe the features of the application. A feature should be discussed in terms of the UI elements, user actions, the back-end functionality and the requirement(s) it is in service of. A feature should be indicated as a “Must-Have” or as a “Nice-to-Have”.
 
 #### Summaries (Must-Have)
 
