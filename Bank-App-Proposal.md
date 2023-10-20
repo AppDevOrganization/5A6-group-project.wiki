@@ -180,8 +180,8 @@ The main way to transfer funds between the Chequing, Savings, and Credit Card ac
 ### [Timeline](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#timeline)
 
 **Milestones:**
-- [UI Implementation](https://github.com/AppDevOrganization/5A6-group-project/milestone/3) => November 3rd
-- [Backend Implementation](https://github.com/AppDevOrganization/5A6-group-project/milestone/2) => November 17th
+- [UI Implementation](https://github.com/AppDevOrganization/5A6-group-project/milestone/3) => November 17th
+- [Backend Implementation](https://github.com/AppDevOrganization/5A6-group-project/milestone/2) => December 7th
 
 (Subject to change)
 
