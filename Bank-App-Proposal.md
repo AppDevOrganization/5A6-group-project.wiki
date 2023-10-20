@@ -28,7 +28,7 @@ It should have a database of payee information, bill details, and payment histor
 The app must have user-friendly registration and login screens with data validation for email addresses, passwords, and account numbers.
 
 #### Dashboard ####
-A well-organized dashboard displaying account balances, recent transactions, and personalized financial insights.
+A well-organized dashboard displaying account balances and recent transactions
 
 #### Transaction History ####
  Users should be able to view and search their transaction history, with options for filtering by date, type, and amount.
