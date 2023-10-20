@@ -54,27 +54,24 @@ Users should be able to update their profile details, including contact informat
 - Error Handling: Proper handling of errors, like failed transactions, is essential, with clear error messages and recovery options.
 - The app should provide options for users to enable or disable notifications for account activity and important alerts. (optional)
 
-Data Dependencies:
+### Data Dependencies ###
 
 - Transaction data is dependent on user profiles and must be linked to the corresponding user accounts.
 
 - Bill payment services depend on stored payee data, including payee names and account numbers.
 
-Validity Constraints:
+### Validity Constraints ###
 
 - All user accounts must have a valid email address and password.
 - All financial transactions must include mandatory fields like recipient information and transaction amount.
 - Bill payment entries must include complete and accurate payee information.
 - All user data, including login credentials, must be securely encrypted to protect against data breaches.
 
-Rules:
+### Rules ###
 
 - User accounts must have unique email addresses or account numbers.
-
 - Transactions should not cause negative account balances. Sufficient funds must be available before a transaction is approved.
-
 - Frequency: For recurring bill payments, there must be a rule for how frequently the payments are made (e.g., monthly, quarterly).
-
 - Implement a rule for session timeout to ensure security if users are inactive for a specified period. (optional)
 
 ## [Part B: Interface Requirements](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#part-b-interface-requirements)
