@@ -1,6 +1,5 @@
 # [CJJ](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#bank-app)
-![Image](https://i.ibb.co/1dSdQjn/cjj.jpg)
-
+![cjjlogo](https://github.com/AppDevOrganization/5A6-group-project/assets/98402030/9e229855-661f-4bc4-8b4f-fde73e3ec0f2)
 ## [Part A: Project Requirements](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#part-a-project-requirements)
 ### [Introduction and Motivation](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal#introduction-and-motivation)
 
