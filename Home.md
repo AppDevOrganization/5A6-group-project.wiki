@@ -7,7 +7,7 @@ _CJJ Official Logo_
 CJJ is a banking app that is focused on efficiency and security, as well as providing top-notch services to meet your every financial need. Our innovative platform seamlessly integrates (what we believe to be) cutting-edge technology to streamline your banking experience, ensuring that managing your finances is not only convenient but also secure. With robust security measures in place, you can trust CJJ to safeguard your personal and financial information at all times. Whether you're looking to effortlessly monitor your accounts, transfer funds, or explore a range of financial tools, our app is designed with your convenience in mind. Experience the future of banking with CJJ, where efficiency, security, and exceptional service come together to redefine your financial journey.
 
 ## Get Started With CJJ
-Want to learn the ins and outs of the CJJ Bank App? Visit the [Get Started]() page.
+Want to learn the ins and outs of the CJJ Bank App? Visit the [Design Documentation]() page.
 
 ![phone](https://github.com/AppDevOrganization/5A6-group-project/assets/98485064/612a9418-3cfa-44e6-8aea-fa0339e8c903)
 
