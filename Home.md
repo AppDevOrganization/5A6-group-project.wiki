@@ -13,3 +13,6 @@ Want to learn the ins and outs of the CJJ Bank App? Visit the [Design Documentat
 
 ## Our Idea
 Want to see the initial idea of our app? Visit the [Proposal](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal) page.
+
+![image](https://github.com/AppDevOrganization/5A6-group-project/assets/98485064/2c6ee803-ecc8-4849-babb-129bc43a4feb)
+
