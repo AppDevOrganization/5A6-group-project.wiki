@@ -10,7 +10,7 @@ CJJ is a banking app that is focused on efficiency and security, as well as prov
 The main motivation for our banking app is to make banking more efficient and secure for users. Ultimately, our goal is to enhance the banking experience to keep up with and exceed the rapidly evolving needs and expectations of today's generation. We want our banking app to appeal even to those who know little of finance and banking so that everyone can use a safe and secure bank.
 
 ## Get Started With CJJ
-Want to learn the ins and outs of the CJJ Bank App? Visit the [Design Documentation]() page.
+Want to learn the ins and outs of the CJJ Bank App? Visit the [Design Documentation](https://github.com/AppDevOrganization/5A6-group-project/wiki/Design-Documentation) page.
 
 ![phone](https://github.com/AppDevOrganization/5A6-group-project/assets/98485064/612a9418-3cfa-44e6-8aea-fa0339e8c903)
 
