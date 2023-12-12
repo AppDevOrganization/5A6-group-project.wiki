@@ -9,4 +9,4 @@ Want to learn the ins and outs of the CJJ Bank App? Visit the [Get Started]() pa
 ![phone](https://github.com/AppDevOrganization/5A6-group-project/assets/98485064/612a9418-3cfa-44e6-8aea-fa0339e8c903)
 
 ## Our Idea
-Want to see the initial idea of our app? Visit the [Proposal]() page.
+Want to see the initial idea of our app? Visit the [Proposal](https://github.com/AppDevOrganization/5A6-group-project/wiki/Bank-App-Proposal) page.
