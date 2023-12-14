@@ -3,11 +3,17 @@ The design documentation page on our Github wiki serves as a comprehensive resou
 
 ## Dependencies and Plugins
 ### Plugins
+#### App Grade File
 - `com.android.application`
 - `org.jetbrains.kotlin.android`
 - `kotlin-parcelize`
 - `com.google.gms.google-services`
-- `com.diffplug.spotless (version 6.23.3)`
+- `com.diffplug.spotless version 6.23.3`
+#### Project Gradle File
+- `com.android.application version 8.2.0 (apply: false)`
+- `com.android.library version 8.2.0 (apply: false)`
+- `org.jetbrains.kotlin.android version 1.8.10 (apply: false)` 
+- `com.google.gms.google-services version 4.4.0 (apply: false)`
 ### Dependencies
 - `androidx.compose.runtime:runtime:1.0.0`
 - `androidx.datastore:datastore-preferences:1.0.0`
