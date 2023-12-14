@@ -47,5 +47,3 @@ When the app first starts up, we initialize a `preferencesDataStore` called `dat
 
 From the user's point of view, when the app first starts up, the CJJ logo is displayed. We use a `LandingScreen` composable that we created to make it happen. We pass in a remembered mutableStateOf `true` that will become `false` once `LandingScreen` is done working. Once it becomes `false`, the real app reveals itself. In `LandingScreen`, we use a `LaunchedEffect` to delay mutable state boolean becoming `false`.
 
-## Main Screen
-Once 
