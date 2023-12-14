@@ -46,3 +46,6 @@ The design documentation page on our Github wiki serves as a comprehensive resou
 When the app first starts up, we initialize a `preferencesDataStore` called `dataStore`, `isDarkModeState` (`mutableStateOf boolean`), and an `authViewModelFactory`. When the app gets created, an `accountsViewModel` and a `transactionsViewModel` get initialized as `ViewModelProviders`, with their own view model factories being passed in, as well as `dataStore` for the `UserPreferencesRepository`. These are all used in various parts of the app. Once that's all done, the content is set to a `Surface` with our `MainScreen` (with all the ViewModels and mutable states passed into it).
 
 From the user's point of view, when the app first starts up, the CJJ logo is displayed. We use a `LandingScreen` composable that we created to make it happen. We pass in a remembered mutableStateOf `true` that will become `false` once `LandingScreen` is done working. Once it becomes `false`, the real app reveals itself. In `LandingScreen`, we use a `LaunchedEffect` to delay mutable state boolean becoming `false`.
+
+## Main Screen
+Once 
